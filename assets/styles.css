@@ -209,7 +209,7 @@ a.ptile:hover { transform: translateY(-4px); }
 .stop-card { position: relative; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; box-shadow: 0 14px 34px rgba(20,22,26,.07); }
 .stop-card::after { content: ""; position: absolute; top: 28px; right: -9px; width: 16px; height: 16px; background: #fff; border-top: 1px solid var(--line); border-right: 1px solid var(--line); transform: rotate(45deg); }
 .stop.right .stop-card::after { right: auto; left: -9px; transform: rotate(-135deg); }
-.stop-card img { display: block; width: calc(100% + 48px); margin: -22px -24px 18px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; background: var(--tint); }
+.stop-card img { display: block; width: calc(100% + 48px); max-width: none; margin: -22px -24px 18px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; background: var(--tint); }
 .stop .when { display: inline-block; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); background: #eef2ff; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
 .stop h3 { margin-bottom: 6px; }
 .stop p { color: var(--ink-soft); margin: 0; }
