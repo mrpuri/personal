@@ -1,14 +1,14 @@
 # Harman Puri: personal website
 
-A single-page personal branding site: point of view, selected writing, achievements, career journey, speaking, testimonials and contact.
+A multi-page personal site: Home, Journey, TEDx talk, Books, Education, Speaking, Podcast and Personal.
 
 Plain HTML and CSS with no build step, so it can be hosted on GitHub Pages, Netlify or Vercel as is.
 
 ## Editing content
 
-- All copy lives in `index.html`.
+- Each page is its own HTML file at the root; all pages share `assets/styles.css`.
 - Anything still marked `class="ph"` is placeholder copy and shows a dashed underline. Replace it with real details, then delete the `.ph` rule in `assets/styles.css`.
-- Add a headshot as `assets/headshot.jpg` and swap the `portrait-fallback` div for `<img src="assets/headshot.jpg" alt="Harman Puri">`.
+- The TEDx photo is loaded from astventures.in. To host it here instead, add it as `assets/tedx.jpg` and update the `img` paths.
 
 ## Preview locally
 
